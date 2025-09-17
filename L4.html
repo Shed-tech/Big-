@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Shed Fresh Laundry</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+    /* Hero Section */
+    header {
+      background-image: url("https://images.unsplash.com/photo-1581579188871-45ea61f2a0c8?auto=format&fit=crop&w=1500&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(128, 0, 128, 0.6); /* Purple overlay */
+    }
+    header h1, header p {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      font-weight: bold;
+    }
+    header p {
+      font-size: 1.3em;
+      margin-top: 10px;
+    }
+    /* Navigation */
+    nav {
+      background: #4b0082;
+      display: flex;
+      justify-content: center;
+      padding: 12px 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffdd00;
+    }
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2.3em;
+      color: #4b0082;
+    }
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .service-box {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .service-box img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    .service-box h3 {
+      color: #4b0082;
+    }
+    /* Why Choose Us */
+    .why-us {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+    .why-us div {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    /* Pricing */
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+    .plan {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .plan h3 {
+      color: #4b0082;
+    }
+    .plan p.price {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin: 10px 0;
+      color: #ff6600;
+    }
+    /* Testimonials */
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .testimonial {
+      background: #f0e6f6;
+      padding: 20px;
+      border-radius: 12px;
+      font-style: italic;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    /* Contact */
+    .contact-info {
+      background: linear-gradient(135deg, #ffdd00, #ff9900);
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      color: #222;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .contact-info a {
+      color: #222;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    /* WhatsApp Button */
+    .whatsapp-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      border-radius: 50%;
+      width: 65px;
+      height: 65px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .whatsapp-button img {
+      width: 38px;
+      height: 38px;
+    }
+    .whatsapp-button:hover {
+      transform: scale(1.15);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Big Shed Fresh Laundry</h1>
+    <p>Your trusted laundry partner in Nasarawa</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#whyus">Why Us</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      At <strong>Big Shed Fresh Laundry</strong>, we don’t just wash clothes — we give them new life.  
+      With modern washing machines, expert dry-cleaning, and quality pressing services, we ensure your garments are always fresh and neatly presented.  
+      Whether you’re a student, professional, or family, our flexible services are tailored to meet your lifestyle.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-box">
+        <img src="https://images.unsplash.com/photo-1581579188871-45ea61f2a0c8?auto=format&fit=crop&w=800&q=80" alt="Washing Machine">
+        <h3>Washing & Folding</h3>
+        <p>Quick and clean washing with neat folding for your daily wear.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://images.unsplash.com/photo-1626814026160-3dc9eeea09f0?auto=format&fit=crop&w=800&q=80" alt="Dry Cleaning">
+        <h3>Dry Cleaning</h3>
+        <p>Professional dry cleaning for delicate and special fabrics.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://images.unsplash.com/photo-1616628188550-23483228c166?auto=format&fit=crop&w=800&q=80" alt="Ironing">
+        <h3>Ironing & Pressing</h3>
+        <p>Perfect ironing to keep your clothes wrinkle-free and sharp.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9ecf02a?auto=format&fit=crop&w=800&q=80" alt="Clothes Delivery">
+        <h3>Pickup & Delivery</h3>
+        <p>Convenient pickup and delivery service around Nasarawa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="whyus">
+    <h2>Why Choose Us?</h2>
+    <div class="why-us">
+      <div>
+        <h3>✔ Affordable Pricing</h3>
+        <p>We offer the best rates without compromising on quality.</p>
+      </div>
+      <div>
+        <h3>✔ Fast Service</h3>
+        <p>Same-day and next-day delivery available.</p>
+      </div>
+      <div>
+        <h3>✔ Trusted by Many</h3>
+        <p>We are the preferred laundry partner for students and professionals in Nasarawa.</p>
+      </div>
+      <div>
+        <h3>✔ Modern Equipment</h3>
+        <p>We use top-quality machines and eco-friendly detergents.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <h2>Our Pricing</h2>
+    <div class="pricing">
+      <div class="plan">
+        <h3>Basic Plan</h3>
+        <p class="price">₦500</p>
+        <p>Per shirt, trousers, or blouse.</p>
+      </div>
+      <div class="plan">
+        <h3>Premium Plan</h3>
+        <p class="price">₦2,000</p>
+        <p>5 clothes washed, ironed, and folded.</p>
+      </div>
+      <div class="plan">
+        <h3>VIP Plan</h3>
+        <p class="price">₦5,000</p>
+        <p>Unlimited clothes per week (pickup & delivery included).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        “Big Shed Fresh Laundry has been a lifesaver! My uniforms are always spotless and neatly pressed.” – <strong>Grace, Student</strong>
+      </div>
+      <div class="testimonial">
+        “Fast pickup and delivery. They save me so much time. Highly recommend!” – <strong>Emmanuel, Lecturer</strong>
+      </div>
+      <div class="testimonial">
+        “Affordable and reliable. The best laundry service around Nasarawa.” – <strong>Aisha, Business Owner</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p><strong>Address:</strong> Federal Polytechnic Nasarawa</p>
+      <p><strong>Phone:</strong> <a href="tel:09135716663">09135716663</a></p>
+      <p><strong>Email:</strong> <a href="mailto:shedracc7@gmail.com">shedracc7@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Big Shed Fresh Laundry | All Rights Reserved</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2349135716663?text=Hello%20Big%20Shed%20Fresh%20Laundry,%20I%20would%20like%20to%20book%20your%20laundry%20service." 
+     target="_blank" 
+     class="whatsapp-button">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>
